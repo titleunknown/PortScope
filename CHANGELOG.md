@@ -8,6 +8,55 @@ a new, separately-licensed version ships.
 
 ---
 
+## [1.0.12] — 2026-12-08
+
+### Updates
+
+- **PortScope now updates itself.** Once a day it looks for a new version, and
+  when there is one it offers to download and install it, then relaunches. No
+  more downloading a zip and replacing the app by hand. Choose **PortScope ▸
+  Check for Updates…** to look right away, and use **Settings ▸ About** to turn
+  automatic checks off or to let updates install on their own. If you had
+  switched the old automatic check off, it stays off.
+- **Updates wait for you in the menu bar.** When PortScope is running in the
+  background, a new version no longer pops up a window over your work: the
+  menu-bar icon shows a download arrow, and the popover offers **Install…**.
+
+### Licensing
+
+- **Buy a License now opens the new Faini Made store** (store.fainimade.com),
+  where checkout is handled by Paddle. Existing license keys work as before.
+- **Lost your key?** Settings ▸ About and the Enter License window link to the
+  store's form that emails your license keys to you again.
+
+---
+
+## [1.0.11] — 2026-12-03
+
+### Licensing
+
+- **PortScope now checks licenses at Faini Made's own license server**
+  (license.fainimade.com), not at Lemon Squeezy, which is shutting down.
+  There's nothing to do: your license key and your activated Macs carry over,
+  and an activated Mac stays activated after the update. Only the license key,
+  the activation ID and the Mac's name are sent, as before.
+- **Please update before March 31, 2027.** After that date, older versions
+  can't reach a license server. They keep working for 14 days from their last
+  successful check, then show "couldn't confirm your license" until updated.
+
+---
+
+## [1.0.10] — 2026-11-09
+
+### Fixes
+
+- **The menu-bar list opens to full height on macOS 26.** On macOS 26 the
+  device list could collapse to a thin strip between the header and the
+  footer, leaving nothing readable. It's now sized to its rows, up to the
+  usual 400 points, on every macOS version.
+
+---
+
 ## [1.0.9] — 2026-11-09
 
 ### Fixes
