@@ -1,6 +1,6 @@
 # PortScope Privacy Policy
 
-**Last updated: 29 September 2026**
+**Last updated: 8 December 2026**
 
 **Faini Made Inc.** ("Faini Made", "we", "us") builds PortScope. This policy
 explains what the PortScope application does and does not do with information on
@@ -9,7 +9,7 @@ your Mac.
 > **The short version.** PortScope has no accounts, no analytics, no telemetry,
 > no advertising, and no tracking. Everything it reads about your hardware stays
 > on your Mac. It makes exactly two kinds of outbound network request: license
-> activation/validation, and an update check — both only in the circumstances
+> activation/validation, and an update check, both only in the circumstances
 > described below.
 
 ---
@@ -54,15 +54,15 @@ connects only in these cases:
 
 ### 3.1 License activation, validation, and deactivation
 
-If you purchase a license, PortScope contacts our licensing provider,
-**Lemon Squeezy**, to activate, periodically validate, or deactivate your
+If you purchase a license, PortScope contacts Faini Made's license server at
+**license.fainimade.com** to activate, periodically validate, or deactivate your
 license. These requests contain:
 
 - your **license key**;
 - your Mac's **computer name**, as set in macOS (for example "Brian's MacBook
-  Pro"), which is sent as the activation's name so that **you** can tell your
-  activated Macs apart and choose which one to deactivate; and
-- an activation identifier returned by the provider.
+  Pro") and the date, which are sent as the activation's name so that **you**
+  can tell your activated Macs apart and choose which one to deactivate; and
+- an activation identifier returned by the license server.
 
 Note that a computer name often contains a person's name. If you would prefer it
 not be sent, change your Mac's name in **System Settings → General → About**
@@ -71,19 +71,24 @@ before activating.
 These requests contain **no** information about your cables, drives, displays,
 devices, test results, or files.
 
-Lemon Squeezy also acts as merchant of record for purchases and processes your
-payment and billing details directly; Faini Made does not receive or store your
-payment card information. See Lemon Squeezy's privacy policy at
-https://www.lemonsqueezy.com/privacy.
+Purchases are processed by our reseller, **Paddle.com**, which acts as merchant
+of record and handles your payment and billing details directly (licenses bought
+before December 2026 were processed by Lemon Squeezy in the same role). Faini
+Made does not receive or store your payment card information. See Paddle's
+privacy policy at https://www.paddle.com/legal/privacy. The license server is
+hosted by Cloudflare, and license key emails are sent through Resend.
 
 ### 3.2 Checking for updates
 
-When you click **Check for Updates**, PortScope requests the latest release
-information from the public GitHub API. If you turn on **Check for updates
-automatically** in **Settings → About** (it is off by default), PortScope makes
-the same request about once a day while it is running. This request contains no personal
-information beyond what any web request necessarily includes, such as your IP
-address, which is handled by GitHub. See GitHub's privacy statement at
+PortScope checks for updates about once a day while it is running, and whenever
+you choose **Check for Updates**. It reads a list of published versions from
+**portscope.fainimade.com** (hosted by Cloudflare) and, if there is a newer
+version and you choose to install it, downloads it from GitHub. This request
+contains no personal information beyond what any web request necessarily
+includes, such as your IP address and the app's version, and it sends nothing
+about your Mac's hardware. You can turn automatic checks off in **Settings →
+About**. See Cloudflare's privacy policy at https://www.cloudflare.com/privacypolicy/
+and GitHub's privacy statement at
 https://docs.github.com/site-policy/privacy-policies.
 
 ### 3.3 System notifications
@@ -119,7 +124,8 @@ responsible for what you then share.
 Because PortScope has no accounts and no telemetry, the only information Faini
 Made may receive about you is:
 
-- **purchase and license information** from Lemon Squeezy, such as your email
+- **purchase and license information** from Paddle (or, for older purchases,
+  Lemon Squeezy), such as your email
   address, order details, license key, and the names of activated machines,
   which we use to fulfil orders, provide support, and enforce license terms; and
 - **anything you choose to send us**, such as the contents of a support email.
@@ -178,6 +184,6 @@ updated" date above and published with the release to which they apply.
 ## Contact
 
 **Faini Made Inc.**
-https://software.fainimade.com
+https://store.fainimade.com
 
 © 2026 Faini Made Inc.
