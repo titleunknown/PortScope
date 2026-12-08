@@ -229,6 +229,6 @@ you install governs your use of that release.
 ## Contact
 
 **Faini Made Inc.**
-https://software.fainimade.com
+https://store.fainimade.com
 
 © 2026 Faini Made Inc. All rights reserved.
