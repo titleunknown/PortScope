@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/titleunknown/PortScope/blob/main/portscope_icon.png" width="128" alt="PortScope app icon"></p>
+<p align="center"><img src="portscope_icon.png" width="128" alt="PortScope app icon"></p>
 
 # PortScope
 
@@ -84,9 +84,10 @@ find out what it actually carries.
 
 Grab the latest signed release from the [Releases page][releases], drag
 **PortScope** to Applications, and open it. It's a standard Developer
-ID–signed, notarized app — no extra tools, no build step.
+ID–signed, notarized app — no extra tools, no build step. From 1.0.12 on,
+PortScope updates itself: **PortScope ▸ Check for Updates…**.
 
-Buy or manage a license at **[software.fainimade.com][store]**.
+Buy a license at **[store.fainimade.com][store]**.
 
 ## Requirements
 
@@ -206,8 +207,8 @@ a flaky connection or an off-grid location never locks you out mid-job.
 
 PortScope runs entirely on your Mac. It reads the system's own IORegistry and
 hardware telemetry, and nothing about your cables, drives, or machine leaves the
-device — the only network calls it ever makes are the license check and an
-optional check for app updates. The diagnostic report is a local file you choose
+device — the only network calls it ever makes are the license check and a
+daily check for app updates (which you can turn off). The diagnostic report is a local file you choose
 to share, with identifying details redacted by default.
 
 ---
@@ -229,4 +230,4 @@ continuity tester, not a replacement — it verifies identity and throughput, no
 pin-level wiring.
 
 [releases]: https://github.com/titleunknown/PortScope/releases
-[store]: https://software.fainimade.com
+[store]: https://store.fainimade.com/?buy=portscope
